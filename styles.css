@@ -1,0 +1,89 @@
+
+/* 1. The Layout Engine */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensures the page is full screen */
+    background-color: #fdfdfd;
+}
+
+/* 2. Header & Navbar (Dark bar at the top) */
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.sitename h1 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* Centers links horizontally */
+    gap: 30px;
+}
+
+.navlink {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navlink:hover, .active {
+    color: #fff;
+    font-weight: bold;
+}
+
+/* 3. The "Welcome Home" Flexbox Centering */
+.maincontent {
+    flex: 1; /* Pushes footer down and centers content vertically */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertical Center */
+    align-items: center; /* Horizontal Center */
+    text-align: center;
+    padding: 40px;
+}
+
+/* 4. Matching the Image Elements */
+.me img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%; /* Makes it a circle */
+    object-fit: cover;
+    border: 3px solid #333;
+    margin-bottom: 25px;
+}
+
+.mainheading {
+    font-size: 2.8rem;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.homedesc {
+    max-width: 650px; /* Prevents text from stretching too wide */
+    line-height: 1.8;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+/* 5. Footer Positioning */
+footer {
+    padding: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    background-color: #fff;
+}
